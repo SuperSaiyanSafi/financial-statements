@@ -36,7 +36,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
         <HeadContent />
       </head>
       <body className="min-h-screen bg-canvas text-ink flex flex-col justify-between">
-        {children}
+        <main className="max-w-4xl mx-auto px-6 py-12">{children}</main>
         <TanStackDevtools
           config={{
             position: 'bottom-right',
