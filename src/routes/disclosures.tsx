@@ -62,7 +62,7 @@ function Disclosures() {
       <td id="note-receivables-a" className="text-right px-5 py-3 border-t border-edge tabular-nums whitespace-nowrap">84,650</td>
     </tr>
     <tr>
-      <th scope="row" className="text-left px-5 py-3 border-t border-edge">Receivables B</th>
+      <th scope="row" className="text-left px-5 py-3 border-t border-edgbue">Receivables B</th>
       <td id="note-receivables-b" className="text-right px-5 py-3 border-t border-edge tabular-nums whitespace-nowrap">65,350</td>
     </tr>
     <tr>
