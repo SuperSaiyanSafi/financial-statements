@@ -13,16 +13,16 @@ function IncomeStatement() {
       <p className="mt-2 text-lg text-ink-soft">For the year ended December 31, 20X5</p>
     <p className="mt-4 text-ink-soft">Amounts are whole US dollars. Expenses are deductions shown in parentheses. 
         This example assumes no other income, expenses, interest, or income taxes.</p>
-   <table>
+  <div className="max-w-2xl mx-auto mt-10 border border-edge rounded-md bg-surface overflow-x-auto">
+<table>
   <thead><tr><th scope="col">Account</th><th scope="col">Amount (USD)</th></tr></thead>
   <tbody>
  
-  
-   <tr>
+  <tr>
     <th scope="row">Net sales</th>
     <td id="net-sales">$1,500,000</td>
   </tr>
-    <tr>
+  <tr>
     <th scope="row">Cost of goods sold</th>
     <td id="cogs">(600,000)</td>
   </tr>
@@ -40,6 +40,7 @@ function IncomeStatement() {
   </tr>
   </tbody>
 </table>
+</div>
     </div>
   )
 }
