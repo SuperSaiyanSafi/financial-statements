@@ -14,7 +14,7 @@ export const Route = createFileRoute('/')({ component: Home })
   wholesale line and accepts custom cake orders, including weddings. View daily
   sales in{" "}
   <a
-    href="https://db-sales-seven.vercel.app"
+    href="https://db-sales-seven.vercel.app/"
     target="_blank" rel="noopener noreferrer"
     className="text-brand underline hover:text-ink"
   >
